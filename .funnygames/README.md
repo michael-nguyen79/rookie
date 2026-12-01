@@ -41,3 +41,5 @@ finish, and use the arrow keys; `.steer-right.down` follows right-key input.
 
 The shared smoke test runs this gameplay in the same sandbox used by the portal,
 while rejecting missing assets and external or out-of-release runtime requests.
+
+The inherited GitHub Pages deployment remains available through manual workflow dispatch. Automatic default-branch releases use the R2 workflow.
