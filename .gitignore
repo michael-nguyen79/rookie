@@ -2,3 +2,7 @@ node_modules
 dist
 .cache
 *.log
+
+.platform
+.release
+test-results
